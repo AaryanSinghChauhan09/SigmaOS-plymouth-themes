@@ -327,7 +327,7 @@ mod plymouth_tests {
 
     #[test]
     fn test_animation_variants() {
-        let anims = vec![
+        let anims = [
             PlymouthAnimation::None,
             PlymouthAnimation::Fade,
             PlymouthAnimation::Slide,
