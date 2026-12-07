@@ -388,3 +388,5 @@ mod plymouth_tests {
         assert!(active.logo_image.is_some());
     }
 }
+
+pub mod plymouth;
