@@ -1,6 +1,6 @@
 ---
 name: sigmaos-plymouth-themes-maintenance
-description: Maintain SigmaOS-plymouth-themes (system): No GitHub description is set; component scope remains unclassified.
+description: "Maintain SigmaOS-plymouth-themes (system): No GitHub description is set; component scope remains unclassified."
 ---
 
 # SigmaOS-plymouth-themes Maintenance & Parity Skill
