@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** No GitHub description is set; component scope remains unclassified.
+- **Description:** Scaffold stub Consolidated into SigmaOS-theme-manager (stub removal 2026-12-08).
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-plymouth-themes` · Version `0.1.0` · Kind `boot_theme` · Category `Boot`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
