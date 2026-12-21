@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-plymouth-themes
 - **Description:** Scaffold stub Consolidated into SigmaOS-theme-manager (stub removal 2026-12-08)
-- **Implementation:** Rust crate — 3 source file(s), ~850 LOC
+- **Implementation:** Rust — 4 source file(s), ~860 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 2
-- **Last commit:** docs: regenerate README with status/consolidation info (2026-12-21)
+- **Last commit:** docs(skill): fill maintenance status fields from STATUS.md (2026-12-21)
 - **Working tree:** clean
 
 ## Connection status
