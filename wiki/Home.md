@@ -1,10 +1,10 @@
 # SigmaOS-plymouth-themes
 
-No GitHub description is set; component scope remains unclassified
+Scaffold stub Consolidated into SigmaOS-theme-manager (stub removal 2026-12-08)
 
 ## Overview
 
-`SigmaOS-plymouth-themes` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-plymouth-themes` — Scaffold stub Consolidated into SigmaOS-theme-manager (stub removal 2026-12-08). It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
