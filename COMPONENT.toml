@@ -7,7 +7,7 @@ description = "Scaffold stub Consolidated into SigmaOS-theme-manager (stub remov
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-plymouth-themes"]
 depends_on = []
 
 [maturity]
