@@ -6,6 +6,12 @@
 - **Tests:** `tests/` present
 - **Provides:** `component`
 
+## Status
+
+**consolidated** — consolidated into `SigmaOS-theme-manager`
+
+Generated scaffold stub; working implementation already exists in SigmaOS-theme-manager. Repo archived (reversible via unarchive).
+
 ## CLI
 
 ```
