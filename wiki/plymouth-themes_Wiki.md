@@ -4,7 +4,7 @@ Scaffold stub Consolidated into SigmaOS-theme-manager (stub removal 2026-12-08)
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-plymouth-themes`
 - **Maturity:** Implemented
 - **Language:** rust
 
