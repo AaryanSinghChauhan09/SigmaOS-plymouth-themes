@@ -3,7 +3,7 @@ name = "sigmaos_plymouth_themes"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS plymouth-themes component"
+description = "Scaffold stub Consolidated into SigmaOS-theme-manager (stub removal 2026-12-08)"
 
 [dependencies]
 
